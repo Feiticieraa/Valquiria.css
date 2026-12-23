@@ -624,3 +624,13 @@
 .valquiria-den .vq-home-links a:hover {
   background: #84515b;
 }
+.vq-test-page {
+  display: none !important;
+  background: #673944;
+  color: #eadcc8;
+  padding: 20px;
+}
+
+.vq-test-page:target {
+  display: block !important;
+}
