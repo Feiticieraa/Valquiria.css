@@ -1,31 +1,32 @@
-
-/* ==========================================
-   VALQUÍRIA — ROYAL ESTATE
-   Romantic Victorian Visual Novel
-   Version 1.0
-========================================== */
+/* =========================================================
+   VALQUÍRIA — THE WESTERN LANDS
+   Romantic Victorian / Dark Savanna
+   Palette inspired by the supplied Pantone reference
+   ========================================================= */
 
 .valquiria-den {
-  --wine: #3c2029;
-  --burgundy: #673944;
-  --rose: #a77b7b;
-  --gold: #c4a477;
-  --parchment: #eadcc8;
-  --paper: #f5ecdf;
-  --ink: #493b36;
-  --shadow: #211d20;
+  --vq-gold: #E7AF49;
+  --vq-rose: #CD8C7C;
+  --vq-plum: #402833;
+  --vq-taupe: #614F48;
+  --vq-russet: #653024;
+  --vq-red: #802F2D;
+  --vq-wine: #472426;
+  --vq-paper: #F0E4D6;
+  --vq-ink: #34252A;
+  --vq-muted: #BDA69A;
 
   width: 100%;
-  max-width: 1100px;
-  margin: 20px auto;
-  padding: 14px;
+  max-width: 920px;
+  margin: 12px auto;
+  padding: 8px;
   box-sizing: border-box;
-
-  background: var(--shadow);
-  color: var(--parchment);
-  border: 1px solid var(--gold);
+  color: var(--vq-paper);
+  background: var(--vq-plum);
+  border: 1px solid var(--vq-gold);
   font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.65;
+  font-size: 14px;
+  line-height: 1.55;
 }
 
 .valquiria-den *,
@@ -34,603 +35,397 @@
   box-sizing: border-box;
 }
 
-/* GLOBAL TYPOGRAPHY */
-
-.valquiria-den h1,
-.valquiria-den h2,
-.valquiria-den h3,
-.valquiria-den p {
-  margin-top: 0;
-}
-
 .valquiria-den a {
-  color: var(--gold);
+  color: inherit;
   text-decoration: none;
-  transition: color .25s ease;
-}
-
-.valquiria-den a:hover {
-  color: var(--parchment);
 }
 
 .valquiria-den img {
   max-width: 100%;
+  height: auto;
 }
 
-/* ==========================================
-   ROYAL HEADER
-========================================== */
+/* Each screen is a sibling. Chapters are placed before the home screen. */
+.valquiria-den .vq-screen {
+  display: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
 
-.vq-header {
+.valquiria-den .vq-screen:target {
+  display: block;
+}
+
+/* Home is visible on first load. A targeted chapter hides it. */
+.valquiria-den .vq-home {
+  display: block;
+}
+
+.valquiria-den .vq-screen:target ~ .vq-home {
+  display: none;
+}
+
+/* HOME */
+.valquiria-den .vq-home-shell {
+  overflow: hidden;
+  background: var(--vq-wine);
+  border: 1px solid var(--vq-gold);
+}
+
+.valquiria-den .vq-masthead {
+  padding: 20px 12px 17px;
   text-align: center;
-  padding: 30px 15px 24px;
-  background: var(--wine);
-  border: 1px solid var(--gold);
-  position: relative;
+  background: var(--vq-plum);
 }
 
-.vq-insignia {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 10px;
-  color: var(--gold);
-  font-size: 30px;
-  line-height: 1;
+.valquiria-den .vq-emblem {
+  color: var(--vq-gold);
+  font-size: 27px;
+  line-height: 1.2;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
 }
 
-.vq-crown {
-  display: inline-block;
-  margin: 0 -5px;
-}
-
-.vq-crown:first-child {
-  transform: rotate(-12deg);
-}
-
-.vq-crown:last-child {
-  transform: rotate(12deg);
-}
-
-.vq-title {
-  margin: 0 !important;
-  color: var(--parchment);
-  font-size: clamp(30px, 6vw, 55px);
+.valquiria-den .vq-name {
+  margin: 0;
+  color: var(--vq-rose);
+  font-size: clamp(29px, 7vw, 48px);
   font-weight: normal;
-  letter-spacing: 7px;
+  letter-spacing: 5px;
+  line-height: 1.15;
   text-transform: uppercase;
 }
 
-.vq-subtitle {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 4px;
+.valquiria-den .vq-kicker {
+  margin-top: 8px;
+  color: var(--vq-gold);
+  font-size: 9px;
+  letter-spacing: 3px;
   text-transform: uppercase;
-  margin-top: 7px;
 }
 
-.vq-divider {
-  color: var(--gold);
-  text-align: center;
-  letter-spacing: 7px;
-  margin: 13px 0;
-}
-
-/* ==========================================
-   HERO BANNER
-========================================== */
-
-.vq-hero {
-  min-height: 250px;
+.valquiria-den .vq-banner {
+  min-height: 190px;
   display: flex;
   align-items: end;
   justify-content: center;
-  padding: 30px 15px;
-
-  background-color: #34272a;
+  padding: 20px 14px;
+  text-align: center;
+  background-color: #33252A;
   background-image:
-    linear-gradient(
-      to top,
-      rgba(25, 18, 22, .95),
-      rgba(25, 18, 22, .12)
-    ),
-    url("PASTE-SAVANNA-IMAGE-URL-HERE");
-
+    linear-gradient(to top, rgba(35, 22, 25, .88), rgba(35, 22, 25, .08)),
+    url("PASTE-DARK-SAVANNA-IMAGE-URL-HERE");
   background-position: center;
   background-size: cover;
-  border: 1px solid var(--gold);
-  text-align: center;
+  border-top: 1px solid var(--vq-gold);
+  border-bottom: 1px solid var(--vq-gold);
 }
 
-.vq-hero-caption {
-  color: var(--parchment);
+.valquiria-den .vq-banner-title {
+  margin: 0;
+  color: #F2E5D4;
+  font-size: clamp(18px, 4vw, 27px);
+  font-weight: normal;
+  letter-spacing: 2px;
   text-shadow: 0 2px 5px #000;
 }
 
-.vq-hero-caption h2 {
-  font-size: clamp(19px, 4vw, 29px);
-  font-weight: normal;
-  letter-spacing: 3px;
-  margin-bottom: 4px;
-}
-
-.vq-hero-caption p {
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 3px;
-  margin: 0;
-}
-
-/* ==========================================
-   NAVIGATION
-========================================== */
-
-.vq-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 7px;
-  padding: 13px 5px;
-  background: var(--burgundy);
-  border: 1px solid var(--gold);
-  border-top: none;
-}
-
-.vq-nav a {
-  display: inline-block;
-  padding: 7px 13px;
-  color: var(--parchment);
-  border: 1px solid transparent;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-.vq-nav a:hover {
-  border-color: var(--gold);
-  background: rgba(0,0,0,.2);
-}
-
-/* ==========================================
-   CONTENT PANELS
-========================================== */
-
-.vq-section {
-  margin-top: 15px;
-  padding: 20px;
-  background: var(--wine);
-  border: 1px solid var(--gold);
-  scroll-margin-top: 15px;
-}
-
-.vq-section-title {
-  color: var(--gold);
-  font-size: 19px;
-  font-weight: normal;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  text-align: center;
-  margin-bottom: 15px !important;
-}
-
-.vq-paper {
-  padding: 18px;
-  background: var(--parchment);
-  color: var(--ink);
-  border: 1px solid var(--gold);
-}
-
-.vq-paper p:last-child {
-  margin-bottom: 0;
-}
-
-.vq-small-label {
-  color: var(--rose);
+.valquiria-den .vq-banner-subtitle {
+  margin: 4px 0 0;
+  color: var(--vq-gold);
   font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  text-shadow: 0 1px 4px #000;
 }
 
-/* ==========================================
-   DIALOGUE SYSTEM
-========================================== */
-
-.vq-dialogue {
-  margin: 10px 0;
-  background: var(--parchment);
-  color: var(--ink);
-  border: 1px solid var(--gold);
+.valquiria-den .vq-intro {
+  margin: 12px;
+  padding: 13px 15px;
+  color: var(--vq-ink);
+  background: var(--vq-paper);
+  border: 1px solid var(--vq-gold);
+  text-align: center;
 }
 
-.vq-dialogue summary {
-  cursor: pointer;
-  padding: 13px 16px;
-  list-style: none;
-  color: var(--wine);
-  font-weight: bold;
-  transition: background .2s ease;
-}
-
-.vq-dialogue summary::-webkit-details-marker {
-  display: none;
-}
-
-.vq-dialogue summary::before {
-  content: "＋";
-  color: var(--rose);
-  margin-right: 10px;
-}
-
-.vq-dialogue[open] summary::before {
-  content: "－";
-}
-
-.vq-dialogue summary:hover {
-  background: #dfcbb4;
-}
-
-.vq-dialogue-content {
-  padding: 0 16px 16px;
-  border-top: 1px solid #c8ae91;
-}
-
-.vq-speaker {
-  color: var(--burgundy);
-  font-weight: bold;
-  font-size: 11px;
+.valquiria-den .vq-intro-label {
+  margin-bottom: 5px;
+  color: var(--vq-red);
+  font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  margin-top: 12px;
 }
 
-.vq-quote {
-  color: var(--ink);
+.valquiria-den .vq-intro p {
+  margin: 4px 0;
+}
+
+.valquiria-den .vq-intro-quote {
   font-style: italic;
-  padding-left: 12px;
-  border-left: 2px solid var(--rose);
 }
 
-/* ==========================================
-   STORY CARDS
-========================================== */
+.valquiria-den .vq-nav-title {
+  margin: 15px 0 9px;
+  color: var(--vq-gold);
+  text-align: center;
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
 
-.vq-card-grid {
+.valquiria-den .vq-nav-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 8px;
+  padding: 0 12px 13px;
 }
 
-.vq-card {
-  padding: 12px;
-  background: var(--parchment);
-  color: var(--ink);
-  border: 1px solid var(--gold);
-}
-
-.vq-card img {
-  width: 100%;
-  height: 125px;
-  object-fit: cover;
+.valquiria-den .vq-nav-card {
   display: block;
-  margin-bottom: 10px;
-  border: 1px solid var(--gold);
+  min-height: 66px;
+  padding: 11px 8px;
+  color: var(--vq-paper);
+  background: var(--vq-russet);
+  border: 1px solid var(--vq-gold);
+  text-align: center;
+  transition: background .2s ease, color .2s ease;
 }
 
-.vq-card h3 {
-  color: var(--burgundy);
-  font-size: 15px;
+.valquiria-den .vq-nav-card:hover {
+  color: var(--vq-plum);
+  background: var(--vq-gold);
+}
+
+.valquiria-den .vq-nav-card strong {
+  display: block;
+  font-size: 12px;
   font-weight: normal;
   letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-/* ==========================================
-   PROPHECY
-========================================== */
+.valquiria-den .vq-nav-card span {
+  display: block;
+  margin-top: 3px;
+  color: var(--vq-muted);
+  font-size: 10px;
+}
 
-.vq-prophecy {
-  padding: 25px 20px;
-  background: var(--parchment);
-  color: var(--ink);
+.valquiria-den .vq-nav-card:hover span {
+  color: var(--vq-plum);
+}
+
+.valquiria-den .vq-home-footer {
+  padding: 10px;
+  color: var(--vq-gold);
+  background: var(--vq-plum);
+  border-top: 1px solid rgba(231,175,73,.55);
   text-align: center;
-  border: 2px double var(--gold);
-  font-style: italic;
+  font-size: 9px;
+  letter-spacing: 2px;
 }
 
-.vq-prophecy p {
-  margin-bottom: 12px;
+/* CHAPTER SCREENS */
+.valquiria-den .vq-chapter {
+  min-height: 300px;
+  padding: 12px;
+  background: var(--vq-plum);
+  border: 1px solid var(--vq-gold);
 }
 
-.vq-prophecy p:last-child {
+.valquiria-den .vq-chapter-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid rgba(231,175,73,.5);
+}
+
+.valquiria-den .vq-chapter-mark {
+  color: var(--vq-gold);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.valquiria-den .vq-back {
+  display: inline-block;
+  padding: 6px 10px;
+  color: var(--vq-paper) !important;
+  background: var(--vq-russet);
+  border: 1px solid var(--vq-gold);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.valquiria-den .vq-back:hover {
+  color: var(--vq-plum) !important;
+  background: var(--vq-gold);
+}
+
+.valquiria-den .vq-chapter-title {
+  margin: 14px 0 12px;
+  color: var(--vq-rose);
+  text-align: center;
+  font-size: clamp(20px, 5vw, 29px);
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.valquiria-den .vq-chapter-art {
+  display: block;
+  width: 100%;
+  max-height: 185px;
+  object-fit: cover;
+  margin: 0 0 12px;
+  border: 1px solid var(--vq-gold);
+}
+
+.valquiria-den .vq-paper {
+  padding: 14px;
+  color: var(--vq-ink);
+  background: var(--vq-paper);
+  border: 1px solid var(--vq-gold);
+}
+
+.valquiria-den .vq-paper p {
+  margin: 0 0 10px;
+}
+
+.valquiria-den .vq-paper p:last-child {
   margin-bottom: 0;
 }
 
-/* ==========================================
-   FOOTER
-========================================== */
-
-.vq-footer {
-  margin-top: 15px;
-  padding: 17px;
-  text-align: center;
-  background: var(--wine);
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-/* ==========================================
-   MOBILE RESPONSIVENESS
-========================================== */
-
-@media (max-width: 600px) {
-  .valquiria-den {
-    padding: 7px;
-  }
-
-  .vq-header {
-    padding: 23px 8px;
-  }
-
-  .vq-title {
-    letter-spacing: 4px;
-  }
-
-  .vq-hero {
-    min-height: 190px;
-  }
-
-  .vq-section {
-    padding: 12px;
-  }
-
-  .vq-card-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .vq-card img {
-    height: 160px;
-  }
-
-  .vq-nav {
-    gap: 3px;
-  }
-
-  .vq-nav a {
-    padding: 7px 8px;
-    font-size: 9px;
-  }
-}
-
-/* COMPACT HOMEPAGE UPDATE */
-
-.valquiria-den {
-  max-width: 850px;
-  padding: 8px;
-  margin: 8px auto;
-}
-
-.vq-header {
-  padding: 16px 10px;
-}
-
-.vq-title {
-  font-size: 34px;
-  letter-spacing: 4px;
-}
-
-.vq-hero {
-  min-height: 165px;
-  padding: 18px 10px;
-}
-
-.vq-nav {
-  padding: 6px;
-  gap: 3px;
-}
-
-.vq-nav a {
-  padding: 5px 8px;
-}
-
-.vq-section {
-  margin-top: 8px;
-  padding: 10px;
-}
-
-.vq-section-title {
-  font-size: 15px;
-  margin-bottom: 8px !important;
-}
-
-.vq-paper {
-  padding: 12px;
-}
-
-.vq-dialogue {
-  margin: 5px 0;
-}
-
-.vq-dialogue summary {
-  padding: 9px 12px;
-  font-size: 12px;
-}
-
-.vq-card-grid {
-  gap: 7px;
-}
-
-.vq-card {
-  padding: 9px;
-}
-
-.vq-footer {
-  margin-top: 8px;
-  padding: 10px;
-}
-
-/* =================================
-   VALQUIRIA — FULL SCREEN STORY MODE
-================================= */
-
-.vq-screen {
-  display: none;
-  min-height: 300px;
-  padding: 18px;
-  background: #3c2029;
-  border: 1px solid #c4a477;
-  margin-top: 8px;
-}
-
-/* Default homepage */
-.vq-screen#vq-home {
-  display: block;
-}
-
-/* Show selected chapter */
-.vq-screen:target {
-  display: block;
-}
-
-/* Hide homepage when another chapter is selected */
-.valquiria-den:has(.vq-screen:target:not(#vq-home))
-#vq-home {
-  display: none;
-}
-
-/* Chapter heading */
-.vq-chapter-title {
-  color: #c4a477;
-  text-align: center;
-  font-size: 19px;
-  letter-spacing: 3px;
-  font-weight: normal;
-  margin: 10px 0 18px;
-}
-
-/* Chapter artwork */
-.vq-chapter-image {
-  width: 100%;
-  max-height: 190px;
-  object-fit: cover;
-  border: 1px solid #c4a477;
-  margin-bottom: 12px;
-}
-
-/* Chapter text */
-.vq-chapter-paper {
-  background: #eadcc8;
-  color: #493b36;
-  padding: 16px;
-  line-height: 1.6;
-}
-
-/* Return button */
-.vq-return {
-  display: block;
-  text-align: center;
-  padding: 10px;
-  margin-top: 14px;
-  background: #673944;
-  color: #eadcc8 !important;
-  border: 1px solid #c4a477;
-  font-size: 11px;
+.valquiria-den .vq-paper-label {
+  margin-bottom: 7px;
+  color: var(--vq-red);
+  font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
-/* Chapter navigation */
-.vq-home-links {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
+.valquiria-den .vq-quote {
+  margin-top: 12px;
+  padding-left: 11px;
+  color: var(--vq-russet);
+  border-left: 2px solid var(--vq-rose);
+  font-style: italic;
 }
 
-.vq-home-links a {
-  background: #673944;
-  border: 1px solid #c4a477;
-  padding: 13px 5px;
+.valquiria-den .vq-chapter-note {
+  margin-top: 10px;
+  padding: 10px;
+  color: var(--vq-paper);
+  background: var(--vq-russet);
+  border: 1px solid rgba(231,175,73,.7);
   text-align: center;
-  color: #eadcc8;
   font-size: 11px;
 }
 
-.vq-home-links a:hover {
-  background: #84515b;
+/* Optional native expandable dialogue inside a chapter */
+.valquiria-den .vq-dialogue {
+  margin-top: 8px;
+  color: var(--vq-ink);
+  background: var(--vq-paper);
+  border: 1px solid var(--vq-gold);
 }
 
-@media(max-width:600px) {
-  .vq-screen {
-    padding: 10px;
+.valquiria-den .vq-dialogue summary {
+  padding: 10px 12px;
+  color: var(--vq-russet);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  list-style: none;
+}
+
+.valquiria-den .vq-dialogue summary::-webkit-details-marker {
+  display: none;
+}
+
+.valquiria-den .vq-dialogue summary:before {
+  content: "+";
+  margin-right: 9px;
+  color: var(--vq-red);
+}
+
+.valquiria-den .vq-dialogue[open] summary:before {
+  content: "−";
+}
+
+.valquiria-den .vq-dialogue-body {
+  padding: 0 12px 12px;
+  color: var(--vq-ink);
+  font-style: italic;
+}
+
+/* PROPHECY */
+.valquiria-den .vq-prophecy {
+  padding: 16px 12px;
+  color: var(--vq-ink);
+  background: #E8D9C8;
+  border: 3px double var(--vq-gold);
+  text-align: center;
+  font-style: italic;
+}
+
+.valquiria-den .vq-prophecy p {
+  margin: 0 0 9px;
+}
+
+.valquiria-den .vq-prophecy p:last-child {
+  margin-bottom: 0;
+}
+
+/* FOOTER */
+.valquiria-den .vq-footer {
+  margin-top: 8px;
+  padding: 11px 8px;
+  color: var(--vq-gold);
+  background: var(--vq-plum);
+  border: 1px solid var(--vq-gold);
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+  .valquiria-den {
+    padding: 5px;
+    margin: 5px auto;
+    font-size: 13px;
   }
 
-  .vq-chapter-image {
-    max-height: 145px;
+  .valquiria-den .vq-banner {
+    min-height: 150px;
   }
-}
 
-/* ===== VALQUIRIA SCREEN NAVIGATION ===== */
+  .valquiria-den .vq-intro {
+    margin: 8px;
+    padding: 11px;
+  }
 
-.valquiria-den .vq-screen {
-  display: none !important;
-  margin: 0;
-  padding: 15px;
-}
+  .valquiria-den .vq-nav-grid {
+    gap: 6px;
+    padding: 0 8px 10px;
+  }
 
-.valquiria-den #vq-home {
-  display: block !important;
-}
+  .valquiria-den .vq-nav-card {
+    min-height: 58px;
+    padding: 9px 5px;
+  }
 
-.valquiria-den .vq-screen:target {
-  display: block !important;
-}
+  .valquiria-den .vq-chapter {
+    padding: 9px;
+  }
 
-.valquiria-den:has(.vq-screen:target:not(#vq-home))
-#vq-home {
-  display: none !important;
-}
-
-.valquiria-den .vq-screen:target {
-  min-height: 280px;
-}
-
-.valquiria-den .vq-return {
-  display: block;
-  margin-top: 20px;
-  padding: 12px;
-  text-align: center;
-  background: #673944;
-  color: #eadcc8 !important;
-  border: 1px solid #c4a477;
-}
-
-.valquiria-den .vq-home-links {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-}
-
-.valquiria-den .vq-home-links a {
-  display: block;
-  padding: 15px 5px;
-  background: #673944;
-  border: 1px solid #c4a477;
-  text-align: center;
-  color: #eadcc8 !important;
-}
-
-.valquiria-den .vq-home-links a:hover {
-  background: #84515b;
-}
-.vq-test-page {
-  display: none !important;
-  background: #673944;
-  color: #eadcc8;
-  padding: 20px;
-}
-
-.vq-test-page:target {
-  display: block !important;
+  .valquiria-den .vq-paper {
+    padding: 11px;
+  }
 }
