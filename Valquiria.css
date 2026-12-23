@@ -570,3 +570,57 @@
     max-height: 145px;
   }
 }
+
+/* ===== VALQUIRIA SCREEN NAVIGATION ===== */
+
+.valquiria-den .vq-screen {
+  display: none !important;
+  margin: 0;
+  padding: 15px;
+}
+
+.valquiria-den #vq-home {
+  display: block !important;
+}
+
+.valquiria-den .vq-screen:target {
+  display: block !important;
+}
+
+.valquiria-den:has(.vq-screen:target:not(#vq-home))
+#vq-home {
+  display: none !important;
+}
+
+.valquiria-den .vq-screen:target {
+  min-height: 280px;
+}
+
+.valquiria-den .vq-return {
+  display: block;
+  margin-top: 20px;
+  padding: 12px;
+  text-align: center;
+  background: #673944;
+  color: #eadcc8 !important;
+  border: 1px solid #c4a477;
+}
+
+.valquiria-den .vq-home-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.valquiria-den .vq-home-links a {
+  display: block;
+  padding: 15px 5px;
+  background: #673944;
+  border: 1px solid #c4a477;
+  text-align: center;
+  color: #eadcc8 !important;
+}
+
+.valquiria-den .vq-home-links a:hover {
+  background: #84515b;
+}
