@@ -403,3 +403,70 @@
     font-size: 9px;
   }
 }
+
+/* COMPACT HOMEPAGE UPDATE */
+
+.valquiria-den {
+  max-width: 850px;
+  padding: 8px;
+  margin: 8px auto;
+}
+
+.vq-header {
+  padding: 16px 10px;
+}
+
+.vq-title {
+  font-size: 34px;
+  letter-spacing: 4px;
+}
+
+.vq-hero {
+  min-height: 165px;
+  padding: 18px 10px;
+}
+
+.vq-nav {
+  padding: 6px;
+  gap: 3px;
+}
+
+.vq-nav a {
+  padding: 5px 8px;
+}
+
+.vq-section {
+  margin-top: 8px;
+  padding: 10px;
+}
+
+.vq-section-title {
+  font-size: 15px;
+  margin-bottom: 8px !important;
+}
+
+.vq-paper {
+  padding: 12px;
+}
+
+.vq-dialogue {
+  margin: 5px 0;
+}
+
+.vq-dialogue summary {
+  padding: 9px 12px;
+  font-size: 12px;
+}
+
+.vq-card-grid {
+  gap: 7px;
+}
+
+.vq-card {
+  padding: 9px;
+}
+
+.vq-footer {
+  margin-top: 8px;
+  padding: 10px;
+}
