@@ -1,23 +1,18 @@
 /* ==========================================================
-   VALQUÍRIA — MATCHING ROYAL ESTATE THEME
-   Fixed marbled wallpaper + faded side edges + framed panels
+   VALQUÍRIA — SAVANNA RED & ANTIQUE GOLD THEME
+   Savanna sunset wallpaper + warm red and antique-gold framed panels
    ========================================================== */
 
 /* PAGE WALLPAPER: replace the image URL with the wallpaper
    URL used by your main den. It stays fixed while scrolling. */
 html, body {
-  background-color: #472426 !important;
+  background-color: #4A241B !important;
   background-image:
     linear-gradient(
-      90deg,
-      rgba(244, 235, 226, .66) 0%,
-      rgba(244, 235, 226, .20) 7%,
-      rgba(244, 235, 226, 0) 17%,
-      rgba(244, 235, 226, 0) 83%,
-      rgba(244, 235, 226, .20) 93%,
-      rgba(244, 235, 226, .66) 100%
+      rgba(246, 235, 221, .48),
+      rgba(246, 235, 221, .48)
     ),
-    url("PASTE-THE-SAME-MARBLED-BACKGROUND-URL-AS-YOUR-MAIN-DEN-HERE") !important;
+    url("https://images.photowall.com/products/52995/savannah-sunset.jpg?h=699&q=85") !important;
   background-position: center center !important;
   background-size: cover !important;
   background-repeat: no-repeat !important;
@@ -25,7 +20,7 @@ html, body {
 }
 
 .valquiria-den {
-  --vq-plum: #472426;
+  --vq-plum: #4A241B;
   --vq-wine: #653024;
   --vq-burgundy: #802F2D;
   --vq-rose: #CD8C7C;
@@ -41,11 +36,11 @@ html, body {
   margin: 12px auto;
   padding: 9px;
   color: var(--vq-ivory);
-  background: rgba(45, 27, 37, .94);
+  background: rgba(55, 29, 20, .96);
   border: 2px solid var(--vq-gold);
   outline: 1px solid rgba(244,236,228,.7);
   outline-offset: 3px;
-  box-shadow: 0 5px 22px rgba(25,14,20,.35);
+  box-shadow: 0 5px 22px rgba(35,18,10,.38);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 13px;
   line-height: 1.6;
@@ -69,7 +64,7 @@ html, body {
 /* Double-line Victorian frame used throughout the main den */
 .valquiria-den .vq-frame {
   padding: 7px;
-  background: linear-gradient(145deg, #802F2D, #402833 70%);
+  background: linear-gradient(145deg, #802F2D, #4A251B 70%);
   border: 1px solid var(--vq-gold);
   box-shadow: inset 0 0 0 2px rgba(224,201,166,.12);
 }
@@ -83,8 +78,8 @@ html, body {
   padding: 20px 12px 17px;
   text-align: center;
   background:
-    radial-gradient(ellipse at 50% 0%, rgba(189,133,139,.20), transparent 65%),
-    linear-gradient(135deg, #653024, #402833);
+    radial-gradient(ellipse at 50% 0%, rgba(231,175,73,.20), transparent 65%),
+    linear-gradient(135deg, #653024, #4A251B);
 }
 
 .valquiria-den .vq-crowns {
@@ -132,7 +127,7 @@ html, body {
   text-align: center;
   background-color: #653024;
   background-image:
-    linear-gradient(180deg, rgba(34,18,24,.30) 0%, rgba(34,18,24,.05) 42%, rgba(34,18,24,.76) 100%),
+    linear-gradient(180deg, rgba(43,20,12,.32) 0%, rgba(43,20,12,.06) 42%, rgba(43,20,12,.78) 100%),
     url("https://images.pexels.com/photos/29684877/pexels-photo-29684877.jpeg?cs=srgb&dl=pexels-jann-bader-411133784-29684877.jpg&fm=jpg");
   background-size: cover;
   background-position: center 58%;
@@ -161,7 +156,7 @@ html, body {
   font-size: 8px;
   letter-spacing: 3px;
   text-transform: uppercase;
-  text-shadow: 0 2px 6px #2B1A1D;
+  text-shadow: 0 2px 6px #2B170F;
 }
 .valquiria-den .vq-hero-title {
   margin: 5px 0 0;
@@ -169,7 +164,7 @@ html, body {
   font-size: clamp(24px, 6vw, 34px);
   font-weight: normal;
   letter-spacing: 4px;
-  text-shadow: 0 2px 8px #2B1A1D, 0 0 18px rgba(20,8,12,.7);
+  text-shadow: 0 2px 8px #2B170F, 0 0 18px rgba(20,8,12,.7);
 }
 .valquiria-den .vq-hero-subtitle {
   margin-top: 3px;
@@ -177,7 +172,7 @@ html, body {
   font-size: 9px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  text-shadow: 0 2px 6px #2B1A1D;
+  text-shadow: 0 2px 6px #2B170F;
 }
 .valquiria-den .vq-hero-queen {
   display: block;
@@ -204,7 +199,7 @@ html, body {
   font-size: 8px;
   letter-spacing: 2px;
   text-transform: uppercase;
-  text-shadow: 0 2px 6px #2B1A1D;
+  text-shadow: 0 2px 6px #2B170F;
 }
 @keyframes vqQueenBob {
   0%, 100% { transform: translateY(0) rotate(-.3deg); }
@@ -269,7 +264,7 @@ html, body {
   padding: 11px 7px;
   min-height: 62px;
   color: var(--vq-ivory);
-  background: linear-gradient(135deg, #653024, #402833);
+  background: linear-gradient(135deg, #653024, #4A251B);
   border: 1px solid var(--vq-gold);
   outline: 1px solid rgba(224,201,166,.18);
   outline-offset: 2px;
@@ -300,7 +295,7 @@ html, body {
 .valquiria-den .vq-story {
   margin: 12px 2px;
   padding: 8px;
-  background: linear-gradient(135deg, rgba(103,59,74,.97), rgba(48,29,40,.98));
+  background: linear-gradient(135deg, rgba(126, 57, 35, .97), rgba(55, 27, 17, .98));
   border: 1px solid var(--vq-gold);
   box-shadow: 0 3px 12px rgba(0,0,0,.24);
 }
@@ -392,7 +387,7 @@ html, body {
   margin-top: 14px;
   padding: 13px 8px;
   color: var(--vq-gold-light);
-  background: linear-gradient(135deg, #653024, #402833);
+  background: linear-gradient(135deg, #653024, #4A251B);
   border: 1px solid var(--vq-gold);
   text-align: center;
   font-size: 10px;
