@@ -475,3 +475,28 @@ html, body {
   outline: 0 !important;
   box-shadow: none !important;
 }
+
+/* =================================
+   VALQUÍRIA — FULL PAGE BACKGROUND
+================================= */
+
+@media (min-width: 220px) {
+
+    body {
+        background-color: #17131a !important;
+        background-image: url("https://i.pinimg.com/736x/60/f3/37/60f337b0140bec36c34fc1924c859635.jpg") !important;
+        background-position: center center !important;
+        background-attachment: fixed !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+    }
+
+    html {
+        background: transparent !important;
+    }
+
+    .main {
+        background: transparent !important;
+    }
+}
+
